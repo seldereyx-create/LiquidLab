@@ -1,2 +1,0 @@
-# LiquidLab
-Code by claude
