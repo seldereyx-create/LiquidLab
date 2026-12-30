@@ -7,7 +7,7 @@ targets:
     sources: [Sources]
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.prefinject.appf1126f86
+        PRODUCT_BUNDLE_IDENTIFIER: com.prefinject.app39014187
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_CFBundleDisplayName: "MyApp"
